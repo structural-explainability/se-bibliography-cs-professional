@@ -1,0 +1,10 @@
+{
+  "source": "references-curated.bib",
+  "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
+  "commit": null,
+  "field": "keywords",
+  "prefix": "venue",
+  "cross_prefix": null,
+  "min_occurrence": 1,
+  "min_cooccurrence": 1
+}

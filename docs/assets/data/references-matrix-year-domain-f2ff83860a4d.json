@@ -1,7 +1,7 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "row_dimension": "year",
@@ -13,15 +13,31 @@
     "2004": {
       "domain:computing-education": 1
     },
+    "2006": {
+      "domain:computing-education": 2
+    },
+    "2008": {
+      "domain:computing-education": 1
+    },
+    "2013": {
+      "domain:computing-education": 2
+    },
     "2014": {
       "domain:computing-education": 1,
       "domain:scientific-computing": 1
     },
+    "2015": {
+      "domain:computing-education": 1
+    },
     "2017": {
+      "domain:computing-education": 2,
       "domain:scientific-computing": 1
     },
-    "2019": {
+    "2018": {
       "domain:computing-education": 1
+    },
+    "2019": {
+      "domain:computing-education": 3
     },
     "2020": {
       "domain:computing-education": 1

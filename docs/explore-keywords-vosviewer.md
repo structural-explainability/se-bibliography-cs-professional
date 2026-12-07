@@ -9,7 +9,7 @@ Minimum records per node: 1.
 Minimum records per link: 1.
 Eligible isolated nodes remain in the data.
 
-Nodes: **23**. Links: **62**.
+Nodes: **31**. Links: **106**.
 
 <iframe
   src="https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-cs-professional%2Fassets%2Fdata%2Fkeywords-vosviewer.json&amp;simple_ui=true"
@@ -27,4 +27,4 @@ Nodes: **23**. Links: **62**.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

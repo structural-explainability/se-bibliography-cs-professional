@@ -1,18 +1,18 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "metrics": {
-    "records": 14,
-    "sections": 4,
+    "records": 25,
+    "sections": 5,
     "earliest_year": 1989,
     "latest_year": 2026,
     "year_span": 37,
     "missing_year": 0,
-    "author_labels": 64,
-    "keyword_labels": 23,
+    "author_labels": 84,
+    "keyword_labels": 31,
     "missing_authors": 0,
     "editor_labels": 0,
     "editor_only_records": 0,
@@ -20,9 +20,10 @@
     "missing_keywords": 0
   },
   "sections": {
-    "Pedagogical foundations and authentic learning": 5,
-    "Professional competencies and curriculum": 3,
+    "Pedagogical foundations and authentic learning": 6,
+    "Professional competencies and curriculum": 5,
     "Professional computing practices and reproducibility": 3,
+    "Version control, testing and workflows in computing courses": 8,
     "Applied Python primary artifacts (project documentation, not peer reviewed)": 3
   }
 }

@@ -1,0 +1,111 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
+    "commit": null
+  },
+  "prefixes": {
+    "domain": {
+      "labels": 3,
+      "records": 25,
+      "single_record_labels": 1,
+      "single_record_label_list": [
+        "domain:data-science"
+      ]
+    },
+    "topic": {
+      "labels": 23,
+      "records": 25,
+      "single_record_labels": 7,
+      "single_record_label_list": [
+        "topic:active-learning",
+        "topic:authentic-assessment",
+        "topic:code-reading",
+        "topic:project-organization",
+        "topic:security-education",
+        "topic:situated-learning",
+        "topic:software-process"
+      ]
+    },
+    "venue": {
+      "labels": 5,
+      "records": 12,
+      "single_record_labels": 3,
+      "single_record_label_list": [
+        "venue:comped",
+        "venue:iticse",
+        "venue:toce"
+      ]
+    }
+  },
+  "prefix_pairs": {
+    "domain × topic": {
+      "possible_pairs": 69,
+      "observed_pairs": 28,
+      "unobserved_pairs": 41,
+      "observed_share": 0.406
+    },
+    "domain × venue": {
+      "possible_pairs": 15,
+      "observed_pairs": 5,
+      "unobserved_pairs": 10,
+      "observed_share": 0.333
+    },
+    "topic × venue": {
+      "possible_pairs": 115,
+      "observed_pairs": 22,
+      "unobserved_pairs": 93,
+      "observed_share": 0.191
+    }
+  },
+  "sections": {
+    "Pedagogical foundations and authentic learning": {
+      "records": 6,
+      "domain": 1,
+      "topic": 12,
+      "venue": 2
+    },
+    "Professional competencies and curriculum": {
+      "records": 5,
+      "domain": 2,
+      "topic": 7,
+      "venue": 1
+    },
+    "Professional computing practices and reproducibility": {
+      "records": 3,
+      "domain": 2,
+      "topic": 7,
+      "venue": 0
+    },
+    "Version control, testing and workflows in computing courses": {
+      "records": 8,
+      "domain": 1,
+      "topic": 9,
+      "venue": 4
+    },
+    "Applied Python primary artifacts (project documentation, not peer reviewed)": {
+      "records": 3,
+      "domain": 1,
+      "topic": 6,
+      "venue": 0
+    }
+  },
+  "metadata": {
+    "missing_doi": [
+      "acmdstf2021competencies",
+      "bonakdarian2017pushing",
+      "case2017lessons",
+      "case2026appliedpython",
+      "case2026epic",
+      "case2026setup",
+      "coleman2018gitkeeper",
+      "glassy2006version",
+      "mcmanus2019project"
+    ],
+    "missing_url": [],
+    "missing_doi_and_url": [],
+    "missing_annotation": [],
+    "missing_keywords": [],
+    "missing_year": []
+  }
+}

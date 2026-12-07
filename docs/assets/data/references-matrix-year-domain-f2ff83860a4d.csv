@@ -1,10 +1,16 @@
 row,column,records
 1989,domain:computing-education,1
 2004,domain:computing-education,1
+2006,domain:computing-education,2
+2008,domain:computing-education,1
+2013,domain:computing-education,2
 2014,domain:computing-education,1
 2014,domain:scientific-computing,1
+2015,domain:computing-education,1
+2017,domain:computing-education,2
 2017,domain:scientific-computing,1
-2019,domain:computing-education,1
+2018,domain:computing-education,1
+2019,domain:computing-education,3
 2020,domain:computing-education,1
 2021,domain:computing-education,1
 2021,domain:data-science,1

@@ -1,11 +1,11 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "counts": {
-    "domain:computing-education": 12,
+    "domain:computing-education": 23,
     "domain:scientific-computing": 2,
     "domain:data-science": 1
   }

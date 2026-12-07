@@ -29,13 +29,18 @@ Author labels do not establish personal identity.
 | Aruliah, D. A. | 1 |
 | Bastiaens, Theo J. | 1 |
 | Becker, Brett A. | 1 |
+| Begel, Andrew | 1 |
 | Blumenthal, Richard L. | 1 |
+| Bonakdarian, Esmail | 1 |
 | Brown, C. Titus | 1 |
 | Brown, John Seely | 1 |
 | Bryan, Jennifer | 1 |
+| Case, Denise M. | 1 |
 | CC2020 Task Force | 1 |
 | Chue Hong, Neil P. | 1 |
+| Coleman, Ben | 1 |
 | Collins, Allan | 1 |
+| Costello, Philip J. | 1 |
 | Cranston, Karen | 1 |
 | Davis, Matt | 1 |
 | de Souza, Juliana Gonçalves | 1 |
@@ -45,21 +50,30 @@ Author labels do not establish personal identity.
 | Eddy, Sarah L. | 1 |
 | Epstein, Susan L. | 1 |
 | Freeman, Scott | 1 |
+| Glassey, Richard | 1 |
+| Glassy, Louis | 1 |
 | Goldweber, Michael | 1 |
 | Gulikers, Judith T. M. | 1 |
 | Guy, Richard T. | 1 |
+| Haaranen, Lassi | 1 |
 | Haddock, Steven H. D. | 1 |
+| Hoot, Charles | 1 |
 | Hou, Daqing | 1 |
 | Huff, Kathryn D. | 1 |
 | Jalote, Pankaj | 1 |
+| Janzen, David S. | 1 |
 | Jordt, Hannah | 1 |
+| Jung, Seikyung | 1 |
 | Kallia, Maria | 1 |
 | Kirschner, Paul A. | 1 |
 | Kitzes, Justin | 1 |
 | Kumar, Amruth N. | 1 |
+| Lawrance, Joseph | 1 |
 | Lea, Douglas | 1 |
+| Lehtinen, Teemu | 1 |
 | Liu, Yu | 1 |
 | McDonough, Miles | 1 |
+| McManus, John W. | 1 |
 | Mitchell, Ian M. | 1 |
 | Nederbragt, Lex | 1 |
 | Okoroafor, Nnadozie | 1 |
@@ -67,26 +81,32 @@ Author labels do not establish personal identity.
 | Patani, Prutha | 1 |
 | Pias, Marcelo | 1 |
 | Plumbley, Mark D. | 1 |
+| Radermacher, Alex | 1 |
 | Raj, Rajendra K. | 1 |
 | Rathore, Santosh Singh | 1 |
 | Reiser, Susan | 1 |
+| Saiedian, Hossein | 1 |
 | Sentance, Sue | 1 |
 | Servin, Christian | 1 |
 | Shepherd, David C. | 1 |
 | Simha, Rahul | 1 |
+| Simon, Beth | 1 |
 | Smith, Michelle K. | 1 |
+| Sommer, Nathan | 1 |
 | Suleiman, Ahmad Daudu | 1 |
 | Teal, Tracy K. | 1 |
 | Tiwari, Saurabh | 1 |
 | Waite, Jane | 1 |
+| Walia, Gursimran | 1 |
 | Waugh, Ben | 1 |
 | Wenderoth, Mary Pat | 1 |
 | White, Ethan P. | 1 |
 | Wilson, Paul | 1 |
 | Winters, Titus | 1 |
+| Wiseman, Charles | 1 |
 | Xiang, Qiao | 1 |
 
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

@@ -79,8 +79,21 @@
   number   = {4},
   doi      = {10.1145/3743684},
   url      = {https://doi.org/10.1145/3743684},
-  keywords = {domain:computing-education, topic:project-based-learning, topic:authentic-practice, topic:curriculum},
+  keywords = {domain:computing-education, topic:project-based-learning, topic:authentic-practice, topic:curriculum, venue:toce},
   annote   = {Review of computing project-based learning implementations and course design attributes; useful for situating EPIC in existing research.}
+}
+
+@article{mcmanus2019project,
+  author   = {McManus, John W. and Costello, Philip J.},
+  title    = {Project Based Learning in Computer Science},
+  year     = {2019},
+  journal  = {Journal of Computing Sciences in Colleges},
+  volume   = {34},
+  number   = {3},
+  pages    = {38--46},
+  url      = {https://dl.acm.org/doi/10.5555/3306465.3306473},
+  keywords = {domain:computing-education, topic:project-based-learning, venue:jcsc},
+  annote   = {CCSC venue precedent for project-based computer science courses.}
 }
 
 % ============================================================
@@ -117,6 +130,30 @@
   url         = {https://dstf.acm.org/},
   keywords    = {domain:computing-education, domain:data-science, topic:competency, topic:curriculum},
   annote      = {Disciplinary reference for integrating computing practices with data science education.}
+}
+
+@inproceedings{begel2008struggles,
+  author    = {Begel, Andrew and Simon, Beth},
+  title     = {Struggles of New College Graduates in Their First Software Development Job},
+  year      = {2008},
+  booktitle = {Proceedings of the 39th SIGCSE Technical Symposium on Computer Science Education},
+  pages     = {226--230},
+  doi       = {10.1145/1352135.1352218},
+  url       = {https://doi.org/10.1145/1352135.1352218},
+  keywords  = {domain:computing-education, topic:workforce-readiness, topic:professional-practice, venue:sigcse-ts},
+  annote    = {Observational evidence that new graduates struggle with communication, collaboration and orientation in professional codebases.}
+}
+
+@inproceedings{radermacher2013gaps,
+  author    = {Radermacher, Alex and Walia, Gursimran},
+  title     = {Gaps Between Industry Expectations and the Abilities of Graduates},
+  year      = {2013},
+  booktitle = {Proceeding of the 44th ACM Technical Symposium on Computer Science Education},
+  pages     = {525--530},
+  doi       = {10.1145/2445196.2445351},
+  url       = {https://doi.org/10.1145/2445196.2445351},
+  keywords  = {domain:computing-education, topic:workforce-readiness, topic:competency, topic:version-control, topic:testing, venue:sigcse-ts},
+  annote    = {Literature review identifying graduate deficiencies including configuration management and testing tools.}
 }
 
 % ============================================================
@@ -160,6 +197,110 @@
   url      = {https://doi.org/10.1002/cae.22775},
   keywords = {domain:computing-education, topic:version-control, topic:github, topic:learning-outcomes},
   annote   = {Empirical related work on structured GitHub use in software engineering education.}
+}
+
+% ============================================================
+% Version control, testing and workflows in computing courses
+% ============================================================
+
+@inproceedings{janzen2006testdriven,
+  author    = {Janzen, David S. and Saiedian, Hossein},
+  title     = {Test-Driven Learning},
+  year      = {2006},
+  booktitle = {Proceedings of the 37th SIGCSE Technical Symposium on Computer Science Education},
+  pages     = {254--258},
+  doi       = {10.1145/1121341.1121419},
+  url       = {https://doi.org/10.1145/1121341.1121419},
+  keywords  = {domain:computing-education, topic:testing, topic:programming-pedagogy, venue:sigcse-ts},
+  annote    = {Teaching programming through examples written as automated tests.}
+}
+
+@article{glassy2006version,
+  author   = {Glassy, Louis},
+  title    = {Using Version Control to Observe Student Software Development Processes},
+  year     = {2006},
+  journal  = {Journal of Computing Sciences in Colleges},
+  volume   = {21},
+  number   = {3},
+  pages    = {99--106},
+  url      = {https://dl.acm.org/doi/10.5555/1089182.1089195},
+  keywords = {domain:computing-education, topic:version-control, topic:software-process, venue:jcsc},
+  annote   = {Early CCSC use of repository history to make student development processes visible.}
+}
+
+@inproceedings{lawrance2013git,
+  author    = {Lawrance, Joseph and Jung, Seikyung and Wiseman, Charles},
+  title     = {Git on the Cloud in the Classroom},
+  year      = {2013},
+  booktitle = {Proceeding of the 44th ACM Technical Symposium on Computer Science Education},
+  pages     = {639--644},
+  doi       = {10.1145/2445196.2445386},
+  url       = {https://doi.org/10.1145/2445196.2445386},
+  keywords  = {domain:computing-education, topic:version-control, topic:development-environment, venue:sigcse-ts},
+  annote    = {Hosted Git repositories as course infrastructure for distributing and collecting student work.}
+}
+
+@inproceedings{haaranen2015git,
+  author    = {Haaranen, Lassi and Lehtinen, Teemu},
+  title     = {Teaching Git on the Side: Version Control System as a Course Platform},
+  year      = {2015},
+  booktitle = {Proceedings of the 2015 ACM Conference on Innovation and Technology in Computer Science Education},
+  pages     = {87--92},
+  doi       = {10.1145/2729094.2742608},
+  url       = {https://doi.org/10.1145/2729094.2742608},
+  keywords  = {domain:computing-education, topic:version-control, topic:professional-practice, venue:iticse},
+  annote    = {Version control learned as a side effect of using it as the course submission platform.}
+}
+
+@article{bonakdarian2017pushing,
+  author   = {Bonakdarian, Esmail},
+  title    = {Pushing {Git} \& {GitHub} in Undergraduate Computer Science Classes},
+  year     = {2017},
+  journal  = {Journal of Computing Sciences in Colleges},
+  volume   = {32},
+  number   = {3},
+  pages    = {119--125},
+  url      = {https://dl.acm.org/doi/abs/10.5555/3015220.3015251},
+  keywords = {domain:computing-education, topic:version-control, topic:github, venue:jcsc},
+  annote   = {CCSC experience report on requiring Git and GitHub across undergraduate courses.}
+}
+
+@article{case2017lessons,
+  author   = {Case, Denise M. and Hoot, Charles},
+  title    = {Developing a Lessons Library for Teaching Version Control},
+  year     = {2017},
+  journal  = {Journal of Computing Sciences in Colleges},
+  volume   = {32},
+  number   = {5},
+  pages    = {88--94},
+  url      = {https://dl.acm.org/doi/10.5555/3069621.3069644},
+  keywords = {domain:computing-education, topic:version-control, topic:scaffolding, venue:jcsc},
+  annote   = {Prior CCSC work by the curator on reusable version control instruction; a direct predecessor for reusable setup and workflow resources.}
+}
+
+@article{coleman2018gitkeeper,
+  author   = {Coleman, Ben and Sommer, Nathan},
+  title    = {Git-keeper: An Automated Assignment Testing Environment Based on Git},
+  year     = {2018},
+  journal  = {Journal of Computing Sciences in Colleges},
+  volume   = {34},
+  number   = {1},
+  pages    = {89--92},
+  url      = {https://dl.acm.org/citation.cfm?id=3280503},
+  keywords = {domain:computing-education, topic:version-control, topic:testing, topic:automated-assessment, venue:jcsc},
+  annote   = {CCSC tool paper combining Git workflows with automated testing of student submissions.}
+}
+
+@inproceedings{glassey2019adopting,
+  author    = {Glassey, Richard},
+  title     = {Adopting {Git}/{GitHub} within Teaching: A Survey of Tool Support},
+  year      = {2019},
+  booktitle = {Proceedings of the ACM Conference on Global Computing Education},
+  pages     = {143--149},
+  doi       = {10.1145/3300115.3309518},
+  url       = {https://doi.org/10.1145/3300115.3309518},
+  keywords  = {domain:computing-education, topic:version-control, topic:github, topic:automated-assessment, venue:comped},
+  annote    = {Survey of tools supporting Git and GitHub in courses; useful for positioning reusable course infrastructure.}
 }
 
 % ============================================================

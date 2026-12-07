@@ -21,31 +21,39 @@ Keyword co-occurrence does not establish semantic equivalence.
 
 | Label | Records |
 | --- | ---: |
-| domain:computing-education | 12 |
-| topic:professional-practice | 8 |
+| domain:computing-education | 23 |
+| topic:version-control | 11 |
+| topic:professional-practice | 10 |
 | topic:curriculum | 5 |
-| topic:competency | 3 |
-| topic:scaffolding | 3 |
-| topic:version-control | 3 |
+| venue:jcsc | 5 |
+| topic:competency | 4 |
+| topic:scaffolding | 4 |
+| topic:testing | 4 |
+| venue:sigcse-ts | 4 |
+| topic:github | 3 |
+| topic:project-based-learning | 3 |
 | domain:scientific-computing | 2 |
 | topic:authentic-practice | 2 |
+| topic:automated-assessment | 2 |
+| topic:development-environment | 2 |
 | topic:experimentation | 2 |
 | topic:learning-outcomes | 2 |
-| topic:project-based-learning | 2 |
+| topic:programming-pedagogy | 2 |
 | topic:reproducibility | 2 |
+| topic:workforce-readiness | 2 |
 | domain:data-science | 1 |
 | topic:active-learning | 1 |
 | topic:authentic-assessment | 1 |
 | topic:code-reading | 1 |
-| topic:development-environment | 1 |
-| topic:github | 1 |
-| topic:programming-pedagogy | 1 |
 | topic:project-organization | 1 |
 | topic:security-education | 1 |
 | topic:situated-learning | 1 |
-| topic:testing | 1 |
+| topic:software-process | 1 |
+| venue:comped | 1 |
+| venue:iticse | 1 |
+| venue:toce | 1 |
 
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

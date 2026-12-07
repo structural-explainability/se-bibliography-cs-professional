@@ -1,0 +1,89 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "domain:computing-education",
+        "weights": {
+          "Documents": 23
+        }
+      },
+      {
+        "id": 2,
+        "label": "domain:data-science",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "domain:scientific-computing",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 4,
+        "label": "venue:comped",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "venue:iticse",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 6,
+        "label": "venue:jcsc",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 7,
+        "label": "venue:sigcse-ts",
+        "weights": {
+          "Documents": 4
+        }
+      },
+      {
+        "id": 8,
+        "label": "venue:toce",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 4,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 5,
+        "strength": 1
+      },
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 5
+      },
+      {
+        "source_id": 1,
+        "target_id": 7,
+        "strength": 4
+      },
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 1
+      }
+    ]
+  }
+}

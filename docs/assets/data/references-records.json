@@ -1,7 +1,7 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "records": [
@@ -112,12 +112,33 @@
         "domain:computing-education",
         "topic:project-based-learning",
         "topic:authentic-practice",
-        "topic:curriculum"
+        "topic:curriculum",
+        "venue:toce"
       ],
       "section": "Pedagogical foundations and authentic learning",
       "url": "https://doi.org/10.1145/3743684",
       "doi": "10.1145/3743684",
       "annotation": "Review of computing project-based learning implementations and course design attributes; useful for situating EPIC in existing research.",
+      "editors": []
+    },
+    {
+      "key": "mcmanus2019project",
+      "kind": "article",
+      "title": "Project Based Learning in Computer Science",
+      "year": 2019,
+      "authors": [
+        "McManus, John W.",
+        "Costello, Philip J."
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:project-based-learning",
+        "venue:jcsc"
+      ],
+      "section": "Pedagogical foundations and authentic learning",
+      "url": "https://dl.acm.org/doi/10.5555/3306465.3306473",
+      "doi": "",
+      "annotation": "CCSC venue precedent for project-based computer science courses.",
       "editors": []
     },
     {
@@ -199,6 +220,50 @@
       "editors": []
     },
     {
+      "key": "begel2008struggles",
+      "kind": "inproceedings",
+      "title": "Struggles of New College Graduates in Their First Software Development Job",
+      "year": 2008,
+      "authors": [
+        "Begel, Andrew",
+        "Simon, Beth"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:workforce-readiness",
+        "topic:professional-practice",
+        "venue:sigcse-ts"
+      ],
+      "section": "Professional competencies and curriculum",
+      "url": "https://doi.org/10.1145/1352135.1352218",
+      "doi": "10.1145/1352135.1352218",
+      "annotation": "Observational evidence that new graduates struggle with communication, collaboration and orientation in professional codebases.",
+      "editors": []
+    },
+    {
+      "key": "radermacher2013gaps",
+      "kind": "inproceedings",
+      "title": "Gaps Between Industry Expectations and the Abilities of Graduates",
+      "year": 2013,
+      "authors": [
+        "Radermacher, Alex",
+        "Walia, Gursimran"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:workforce-readiness",
+        "topic:competency",
+        "topic:version-control",
+        "topic:testing",
+        "venue:sigcse-ts"
+      ],
+      "section": "Professional competencies and curriculum",
+      "url": "https://doi.org/10.1145/2445196.2445351",
+      "doi": "10.1145/2445196.2445351",
+      "annotation": "Literature review identifying graduate deficiencies including configuration management and testing tools.",
+      "editors": []
+    },
+    {
       "key": "wilson2014best",
       "kind": "article",
       "title": "Best Practices for Scientific Computing",
@@ -277,6 +342,174 @@
       "url": "https://doi.org/10.1002/cae.22775",
       "doi": "10.1002/cae.22775",
       "annotation": "Empirical related work on structured GitHub use in software engineering education.",
+      "editors": []
+    },
+    {
+      "key": "janzen2006testdriven",
+      "kind": "inproceedings",
+      "title": "Test-Driven Learning",
+      "year": 2006,
+      "authors": [
+        "Janzen, David S.",
+        "Saiedian, Hossein"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:testing",
+        "topic:programming-pedagogy",
+        "venue:sigcse-ts"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://doi.org/10.1145/1121341.1121419",
+      "doi": "10.1145/1121341.1121419",
+      "annotation": "Teaching programming through examples written as automated tests.",
+      "editors": []
+    },
+    {
+      "key": "glassy2006version",
+      "kind": "article",
+      "title": "Using Version Control to Observe Student Software Development Processes",
+      "year": 2006,
+      "authors": [
+        "Glassy, Louis"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:software-process",
+        "venue:jcsc"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://dl.acm.org/doi/10.5555/1089182.1089195",
+      "doi": "",
+      "annotation": "Early CCSC use of repository history to make student development processes visible.",
+      "editors": []
+    },
+    {
+      "key": "lawrance2013git",
+      "kind": "inproceedings",
+      "title": "Git on the Cloud in the Classroom",
+      "year": 2013,
+      "authors": [
+        "Lawrance, Joseph",
+        "Jung, Seikyung",
+        "Wiseman, Charles"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:development-environment",
+        "venue:sigcse-ts"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://doi.org/10.1145/2445196.2445386",
+      "doi": "10.1145/2445196.2445386",
+      "annotation": "Hosted Git repositories as course infrastructure for distributing and collecting student work.",
+      "editors": []
+    },
+    {
+      "key": "haaranen2015git",
+      "kind": "inproceedings",
+      "title": "Teaching Git on the Side: Version Control System as a Course Platform",
+      "year": 2015,
+      "authors": [
+        "Haaranen, Lassi",
+        "Lehtinen, Teemu"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:professional-practice",
+        "venue:iticse"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://doi.org/10.1145/2729094.2742608",
+      "doi": "10.1145/2729094.2742608",
+      "annotation": "Version control learned as a side effect of using it as the course submission platform.",
+      "editors": []
+    },
+    {
+      "key": "bonakdarian2017pushing",
+      "kind": "article",
+      "title": "Pushing Git & GitHub in Undergraduate Computer Science Classes",
+      "year": 2017,
+      "authors": [
+        "Bonakdarian, Esmail"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:github",
+        "venue:jcsc"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://dl.acm.org/doi/abs/10.5555/3015220.3015251",
+      "doi": "",
+      "annotation": "CCSC experience report on requiring Git and GitHub across undergraduate courses.",
+      "editors": []
+    },
+    {
+      "key": "case2017lessons",
+      "kind": "article",
+      "title": "Developing a Lessons Library for Teaching Version Control",
+      "year": 2017,
+      "authors": [
+        "Case, Denise M.",
+        "Hoot, Charles"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:scaffolding",
+        "venue:jcsc"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://dl.acm.org/doi/10.5555/3069621.3069644",
+      "doi": "",
+      "annotation": "Prior CCSC work by the curator on reusable version control instruction; a direct predecessor for reusable setup and workflow resources.",
+      "editors": []
+    },
+    {
+      "key": "coleman2018gitkeeper",
+      "kind": "article",
+      "title": "Git-keeper: An Automated Assignment Testing Environment Based on Git",
+      "year": 2018,
+      "authors": [
+        "Coleman, Ben",
+        "Sommer, Nathan"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:testing",
+        "topic:automated-assessment",
+        "venue:jcsc"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://dl.acm.org/citation.cfm?id=3280503",
+      "doi": "",
+      "annotation": "CCSC tool paper combining Git workflows with automated testing of student submissions.",
+      "editors": []
+    },
+    {
+      "key": "glassey2019adopting",
+      "kind": "inproceedings",
+      "title": "Adopting Git/GitHub within Teaching: A Survey of Tool Support",
+      "year": 2019,
+      "authors": [
+        "Glassey, Richard"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:github",
+        "topic:automated-assessment",
+        "venue:comped"
+      ],
+      "section": "Version control, testing and workflows in computing courses",
+      "url": "https://doi.org/10.1145/3300115.3309518",
+      "doi": "10.1145/3300115.3309518",
+      "annotation": "Survey of tools supporting Git and GitHub in courses; useful for positioning reusable course infrastructure.",
       "editors": []
     },
     {

@@ -26,47 +26,64 @@
 
 | Research area | Records |
 | --- | ---: |
-| [Pedagogical foundations and authentic learning](#section-890faddd2e0a86af) | 5 |
-| [Professional competencies and curriculum](#section-dfc7ed94e02af802) | 3 |
+| [Pedagogical foundations and authentic learning](#section-890faddd2e0a86af) | 6 |
+| [Professional competencies and curriculum](#section-dfc7ed94e02af802) | 5 |
 | [Professional computing practices and reproducibility](#section-80e7de4836015ba8) | 3 |
+| [Version control, testing and workflows in computing courses](#section-80ee154f4b576184) | 8 |
 | [Applied Python primary artifacts (project documentation, not peer reviewed)](#section-a4268eceece3a85a) | 3 |
-| **Total records** | **14** |
+| **Total records** | **25** |
 
 <a id="section-890faddd2e0a86af"></a>
 
 ## Pedagogical foundations and authentic learning
 
-- Brown, John Seely; Collins, Allan; Duguid, Paul (1989). [Situated Cognition and the Culture of Learning](<https://doi.org/10.3102/0013189X018001032>). — Theoretical foundation for learning through meaningful activity in authentic contexts.
-- Gulikers, Judith T. M.; Bastiaens, Theo J.; Kirschner, Paul A. (2004). [A Five-Dimensional Framework for Authentic Assessment](<https://doi.org/10.1007/BF02504676>). — Framework for relating assessment design to professional practice; relevant to assessing complete project artifacts.
-- Freeman, Scott; Eddy, Sarah L.; McDonough, Miles; Smith, Michelle K.; Okoroafor, Nnadozie; Jordt, Hannah; Wenderoth, Mary Pat (2014). [Active Learning Increases Student Performance in Science, Engineering, and Mathematics](<https://doi.org/10.1073/pnas.1319030111>). — Broad STEM evidence for active learning; not a direct evaluation of the Applied Python approach.
-- Sentance, Sue; Waite, Jane; Kallia, Maria (2019). [Teaching Computer Programming with PRIMM: A Sociocultural Perspective](<https://doi.org/10.1080/08993408.2019.1608781>). — Predict, Run, Investigate, Modify, Make is a close pedagogical comparator for EPIC; distinguish its school setting from professional project workflows.
-- Suleiman, Ahmad Daudu; Hou, Daqing; Liu, Yu; DeWaters, Jan E.; Shepherd, David C.; de Souza, Juliana Gonçalves (2025). [Systematic Literature Review on Project-Based Learning in Computing Education](<https://doi.org/10.1145/3743684>). — Review of computing project-based learning implementations and course design attributes; useful for situating EPIC in existing research.
+- Brown, John Seely; Collins, Allan; Duguid, Paul (1989). [Situated Cognition and the Culture of Learning](<https://doi.org/10.3102/0013189X018001032>). Theoretical foundation for learning through meaningful activity in authentic contexts.
+- Gulikers, Judith T. M.; Bastiaens, Theo J.; Kirschner, Paul A. (2004). [A Five-Dimensional Framework for Authentic Assessment](<https://doi.org/10.1007/BF02504676>). Framework for relating assessment design to professional practice; relevant to assessing complete project artifacts.
+- Freeman, Scott; Eddy, Sarah L.; McDonough, Miles; Smith, Michelle K.; Okoroafor, Nnadozie; Jordt, Hannah; Wenderoth, Mary Pat (2014). [Active Learning Increases Student Performance in Science, Engineering, and Mathematics](<https://doi.org/10.1073/pnas.1319030111>). Broad STEM evidence for active learning; not a direct evaluation of the Applied Python approach.
+- Sentance, Sue; Waite, Jane; Kallia, Maria (2019). [Teaching Computer Programming with PRIMM: A Sociocultural Perspective](<https://doi.org/10.1080/08993408.2019.1608781>). Predict, Run, Investigate, Modify, Make is a close pedagogical comparator for EPIC; distinguish its school setting from professional project workflows.
+- Suleiman, Ahmad Daudu; Hou, Daqing; Liu, Yu; DeWaters, Jan E.; Shepherd, David C.; de Souza, Juliana Gonçalves (2025). [Systematic Literature Review on Project-Based Learning in Computing Education](<https://doi.org/10.1145/3743684>). Review of computing project-based learning implementations and course design attributes; useful for situating EPIC in existing research.
+- McManus, John W.; Costello, Philip J. (2019). [Project Based Learning in Computer Science](<https://dl.acm.org/doi/10.5555/3306465.3306473>). CCSC venue precedent for project-based computer science courses.
 
 <a id="section-dfc7ed94e02af802"></a>
 
 ## Professional competencies and curriculum
 
-- CC2020 Task Force (2020). [Computing Curricula 2020: Paradigms for Global Computing Education](<https://doi.org/10.1145/3467967>). — Cross-disciplinary curricular guidance linking knowledge, skills, and dispositions.
-- Kumar, Amruth N.; Raj, Rajendra K.; Aly, Sherif G.; Anderson, Monica D.; Becker, Brett A.; Blumenthal, Richard L.; Eaton, Eric; Epstein, Susan L.; Goldweber, Michael; Jalote, Pankaj; Lea, Douglas; Oudshoorn, Michael; Pias, Marcelo; Reiser, Susan; Servin, Christian; Simha, Rahul; Winters, Titus; Xiang, Qiao (2024). [Computer Science Curricula 2023](<https://csed.acm.org/>). — Current computer science curricular framework; supports analysis of professional dispositions and security competencies.
-- ACM Data Science Task Force (2021). [Computing Competencies for Undergraduate Data Science Curricula](<https://dstf.acm.org/>). — Disciplinary reference for integrating computing practices with data science education.
+- CC2020 Task Force (2020). [Computing Curricula 2020: Paradigms for Global Computing Education](<https://doi.org/10.1145/3467967>). Cross-disciplinary curricular guidance linking knowledge, skills, and dispositions.
+- Kumar, Amruth N.; Raj, Rajendra K.; Aly, Sherif G.; Anderson, Monica D.; Becker, Brett A.; Blumenthal, Richard L.; Eaton, Eric; Epstein, Susan L.; Goldweber, Michael; Jalote, Pankaj; Lea, Douglas; Oudshoorn, Michael; Pias, Marcelo; Reiser, Susan; Servin, Christian; Simha, Rahul; Winters, Titus; Xiang, Qiao (2024). [Computer Science Curricula 2023](<https://csed.acm.org/>). Current computer science curricular framework; supports analysis of professional dispositions and security competencies.
+- ACM Data Science Task Force (2021). [Computing Competencies for Undergraduate Data Science Curricula](<https://dstf.acm.org/>). Disciplinary reference for integrating computing practices with data science education.
+- Begel, Andrew; Simon, Beth (2008). [Struggles of New College Graduates in Their First Software Development Job](<https://doi.org/10.1145/1352135.1352218>). Observational evidence that new graduates struggle with communication, collaboration and orientation in professional codebases.
+- Radermacher, Alex; Walia, Gursimran (2013). [Gaps Between Industry Expectations and the Abilities of Graduates](<https://doi.org/10.1145/2445196.2445351>). Literature review identifying graduate deficiencies including configuration management and testing tools.
 
 <a id="section-80e7de4836015ba8"></a>
 
 ## Professional computing practices and reproducibility
 
-- Wilson, Greg; Aruliah, D. A.; Brown, C. Titus; Chue Hong, Neil P.; Davis, Matt; Guy, Richard T.; Haddock, Steven H. D.; Huff, Kathryn D.; Mitchell, Ian M.; Plumbley, Mark D.; Waugh, Ben; White, Ethan P.; Wilson, Paul (2014). [Best Practices for Scientific Computing](<https://doi.org/10.1371/journal.pbio.1001745>). — Motivates teaching maintainable code, version control, testing, and automation as routine computing skills.
-- Wilson, Greg; Bryan, Jennifer; Cranston, Karen; Kitzes, Justin; Nederbragt, Lex; Teal, Tracy K. (2017). [Good Enough Practices in Scientific Computing](<https://doi.org/10.1371/journal.pcbi.1005510>). — Accessible baseline practices for organizing projects, managing data, collaborating and tracking work; a close analogue for reusable setup guidance.
-- Patani, Prutha; Tiwari, Saurabh; Rathore, Santosh Singh (2024). [The Impact of GitHub on Students' Learning and Engagement in a Software Engineering Course](<https://doi.org/10.1002/cae.22775>). — Empirical related work on structured GitHub use in software engineering education.
+- Wilson, Greg; Aruliah, D. A.; Brown, C. Titus; Chue Hong, Neil P.; Davis, Matt; Guy, Richard T.; Haddock, Steven H. D.; Huff, Kathryn D.; Mitchell, Ian M.; Plumbley, Mark D.; Waugh, Ben; White, Ethan P.; Wilson, Paul (2014). [Best Practices for Scientific Computing](<https://doi.org/10.1371/journal.pbio.1001745>). Motivates teaching maintainable code, version control, testing, and automation as routine computing skills.
+- Wilson, Greg; Bryan, Jennifer; Cranston, Karen; Kitzes, Justin; Nederbragt, Lex; Teal, Tracy K. (2017). [Good Enough Practices in Scientific Computing](<https://doi.org/10.1371/journal.pcbi.1005510>). Accessible baseline practices for organizing projects, managing data, collaborating and tracking work; a close analogue for reusable setup guidance.
+- Patani, Prutha; Tiwari, Saurabh; Rathore, Santosh Singh (2024). [The Impact of GitHub on Students' Learning and Engagement in a Software Engineering Course](<https://doi.org/10.1002/cae.22775>). Empirical related work on structured GitHub use in software engineering education.
+
+<a id="section-80ee154f4b576184"></a>
+
+## Version control, testing and workflows in computing courses
+
+- Janzen, David S.; Saiedian, Hossein (2006). [Test-Driven Learning](<https://doi.org/10.1145/1121341.1121419>). Teaching programming through examples written as automated tests.
+- Glassy, Louis (2006). [Using Version Control to Observe Student Software Development Processes](<https://dl.acm.org/doi/10.5555/1089182.1089195>). Early CCSC use of repository history to make student development processes visible.
+- Lawrance, Joseph; Jung, Seikyung; Wiseman, Charles (2013). [Git on the Cloud in the Classroom](<https://doi.org/10.1145/2445196.2445386>). Hosted Git repositories as course infrastructure for distributing and collecting student work.
+- Haaranen, Lassi; Lehtinen, Teemu (2015). [Teaching Git on the Side: Version Control System as a Course Platform](<https://doi.org/10.1145/2729094.2742608>). Version control learned as a side effect of using it as the course submission platform.
+- Bonakdarian, Esmail (2017). [Pushing Git &amp; GitHub in Undergraduate Computer Science Classes](<https://dl.acm.org/doi/abs/10.5555/3015220.3015251>). CCSC experience report on requiring Git and GitHub across undergraduate courses.
+- Case, Denise M.; Hoot, Charles (2017). [Developing a Lessons Library for Teaching Version Control](<https://dl.acm.org/doi/10.5555/3069621.3069644>). Prior CCSC work by the curator on reusable version control instruction; a direct predecessor for reusable setup and workflow resources.
+- Coleman, Ben; Sommer, Nathan (2018). [Git-keeper: An Automated Assignment Testing Environment Based on Git](<https://dl.acm.org/citation.cfm?id=3280503>). CCSC tool paper combining Git workflows with automated testing of student submissions.
+- Glassey, Richard (2019). [Adopting Git/GitHub within Teaching: A Survey of Tool Support](<https://doi.org/10.1145/3300115.3309518>). Survey of tools supporting Git and GitHub in courses; useful for positioning reusable course infrastructure.
 
 <a id="section-a4268eceece3a85a"></a>
 
 ## Applied Python primary artifacts (project documentation, not peer reviewed)
 
-- Case, Denise (2026). [Applied Python](<https://github.com/applied-python>). — Primary artifact for the proposed reusable instructional architecture; document the exact revision used in the paper.
-- Case, Denise (2026). [Applied Python: Setup](<https://github.com/applied-python/setup>). — Primary artifact for course-independent machine preparation and verification.
-- Case, Denise (2026). [Applied Python: EPIC Workflows](<https://github.com/applied-python/epic>). — Primary artifact for Explore, Perform Initial Experiment, Implement a Custom Project, and Communicate Results Professionally.
+- Case, Denise (2026). [Applied Python](<https://github.com/applied-python>). Primary artifact for the proposed reusable instructional architecture; document the exact revision used in the paper.
+- Case, Denise (2026). [Applied Python: Setup](<https://github.com/applied-python/setup>). Primary artifact for course-independent machine preparation and verification.
+- Case, Denise (2026). [Applied Python: EPIC Workflows](<https://github.com/applied-python/epic>). Primary artifact for Explore, Perform Initial Experiment, Implement a Custom Project, and Communicate Results Professionally.
 
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

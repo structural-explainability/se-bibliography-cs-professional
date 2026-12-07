@@ -45,405 +45,545 @@
       },
       {
         "id": 7,
-        "label": "Blumenthal, Richard L.",
+        "label": "Begel, Andrew",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 8,
-        "label": "Brown, C. Titus",
+        "label": "Blumenthal, Richard L.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 9,
-        "label": "Brown, John Seely",
+        "label": "Bonakdarian, Esmail",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 10,
-        "label": "Bryan, Jennifer",
+        "label": "Brown, C. Titus",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 11,
-        "label": "CC2020 Task Force",
+        "label": "Brown, John Seely",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 12,
-        "label": "Case, Denise",
+        "label": "Bryan, Jennifer",
         "weights": {
-          "Documents": 3
+          "Documents": 1
         }
       },
       {
         "id": 13,
-        "label": "Chue Hong, Neil P.",
+        "label": "CC2020 Task Force",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 14,
-        "label": "Collins, Allan",
+        "label": "Case, Denise",
         "weights": {
-          "Documents": 1
+          "Documents": 3
         }
       },
       {
         "id": 15,
-        "label": "Cranston, Karen",
+        "label": "Case, Denise M.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 16,
-        "label": "Davis, Matt",
+        "label": "Chue Hong, Neil P.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 17,
-        "label": "DeWaters, Jan E.",
+        "label": "Coleman, Ben",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 18,
-        "label": "Duguid, Paul",
+        "label": "Collins, Allan",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 19,
-        "label": "Eaton, Eric",
+        "label": "Costello, Philip J.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 20,
-        "label": "Eddy, Sarah L.",
+        "label": "Cranston, Karen",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 21,
-        "label": "Epstein, Susan L.",
+        "label": "Davis, Matt",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 22,
-        "label": "Freeman, Scott",
+        "label": "DeWaters, Jan E.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 23,
-        "label": "Goldweber, Michael",
+        "label": "Duguid, Paul",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 24,
-        "label": "Gulikers, Judith T. M.",
+        "label": "Eaton, Eric",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 25,
-        "label": "Guy, Richard T.",
+        "label": "Eddy, Sarah L.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 26,
-        "label": "Haddock, Steven H. D.",
+        "label": "Epstein, Susan L.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 27,
-        "label": "Hou, Daqing",
+        "label": "Freeman, Scott",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 28,
-        "label": "Huff, Kathryn D.",
+        "label": "Glassey, Richard",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 29,
-        "label": "Jalote, Pankaj",
+        "label": "Glassy, Louis",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 30,
-        "label": "Jordt, Hannah",
+        "label": "Goldweber, Michael",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 31,
-        "label": "Kallia, Maria",
+        "label": "Gulikers, Judith T. M.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 32,
-        "label": "Kirschner, Paul A.",
+        "label": "Guy, Richard T.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 33,
-        "label": "Kitzes, Justin",
+        "label": "Haaranen, Lassi",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 34,
-        "label": "Kumar, Amruth N.",
+        "label": "Haddock, Steven H. D.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 35,
-        "label": "Lea, Douglas",
+        "label": "Hoot, Charles",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 36,
-        "label": "Liu, Yu",
+        "label": "Hou, Daqing",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 37,
-        "label": "McDonough, Miles",
+        "label": "Huff, Kathryn D.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 38,
-        "label": "Mitchell, Ian M.",
+        "label": "Jalote, Pankaj",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 39,
-        "label": "Nederbragt, Lex",
+        "label": "Janzen, David S.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 40,
-        "label": "Okoroafor, Nnadozie",
+        "label": "Jordt, Hannah",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 41,
-        "label": "Oudshoorn, Michael",
+        "label": "Jung, Seikyung",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 42,
-        "label": "Patani, Prutha",
+        "label": "Kallia, Maria",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 43,
-        "label": "Pias, Marcelo",
+        "label": "Kirschner, Paul A.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 44,
-        "label": "Plumbley, Mark D.",
+        "label": "Kitzes, Justin",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 45,
-        "label": "Raj, Rajendra K.",
+        "label": "Kumar, Amruth N.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 46,
-        "label": "Rathore, Santosh Singh",
+        "label": "Lawrance, Joseph",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 47,
-        "label": "Reiser, Susan",
+        "label": "Lea, Douglas",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 48,
-        "label": "Sentance, Sue",
+        "label": "Lehtinen, Teemu",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 49,
-        "label": "Servin, Christian",
+        "label": "Liu, Yu",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 50,
-        "label": "Shepherd, David C.",
+        "label": "McDonough, Miles",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 51,
-        "label": "Simha, Rahul",
+        "label": "McManus, John W.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 52,
-        "label": "Smith, Michelle K.",
+        "label": "Mitchell, Ian M.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 53,
-        "label": "Suleiman, Ahmad Daudu",
+        "label": "Nederbragt, Lex",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 54,
-        "label": "Teal, Tracy K.",
+        "label": "Okoroafor, Nnadozie",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 55,
-        "label": "Tiwari, Saurabh",
+        "label": "Oudshoorn, Michael",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 56,
-        "label": "Waite, Jane",
+        "label": "Patani, Prutha",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 57,
-        "label": "Waugh, Ben",
+        "label": "Pias, Marcelo",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 58,
-        "label": "Wenderoth, Mary Pat",
+        "label": "Plumbley, Mark D.",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 59,
-        "label": "White, Ethan P.",
+        "label": "Radermacher, Alex",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 60,
-        "label": "Wilson, Greg",
+        "label": "Raj, Rajendra K.",
         "weights": {
-          "Documents": 2
+          "Documents": 1
         }
       },
       {
         "id": 61,
-        "label": "Wilson, Paul",
+        "label": "Rathore, Santosh Singh",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 62,
-        "label": "Winters, Titus",
+        "label": "Reiser, Susan",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 63,
-        "label": "Xiang, Qiao",
+        "label": "Saiedian, Hossein",
         "weights": {
           "Documents": 1
         }
       },
       {
         "id": 64,
+        "label": "Sentance, Sue",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 65,
+        "label": "Servin, Christian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 66,
+        "label": "Shepherd, David C.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 67,
+        "label": "Simha, Rahul",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 68,
+        "label": "Simon, Beth",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 69,
+        "label": "Smith, Michelle K.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 70,
+        "label": "Sommer, Nathan",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 71,
+        "label": "Suleiman, Ahmad Daudu",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 72,
+        "label": "Teal, Tracy K.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 73,
+        "label": "Tiwari, Saurabh",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 74,
+        "label": "Waite, Jane",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 75,
+        "label": "Walia, Gursimran",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 76,
+        "label": "Waugh, Ben",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 77,
+        "label": "Wenderoth, Mary Pat",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 78,
+        "label": "White, Ethan P.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 79,
+        "label": "Wilson, Greg",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 80,
+        "label": "Wilson, Paul",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 81,
+        "label": "Winters, Titus",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 82,
+        "label": "Wiseman, Charles",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 83,
+        "label": "Xiang, Qiao",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 84,
         "label": "de Souza, Juliana Gonçalves",
         "weights": {
           "Documents": 1

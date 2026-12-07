@@ -1,7 +1,7 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "row_dimension": "prefix:domain",
@@ -11,20 +11,24 @@
       "topic:active-learning": 1,
       "topic:authentic-assessment": 1,
       "topic:authentic-practice": 2,
+      "topic:automated-assessment": 2,
       "topic:code-reading": 1,
-      "topic:competency": 3,
+      "topic:competency": 4,
       "topic:curriculum": 5,
-      "topic:development-environment": 1,
+      "topic:development-environment": 2,
       "topic:experimentation": 2,
-      "topic:github": 1,
+      "topic:github": 3,
       "topic:learning-outcomes": 2,
-      "topic:professional-practice": 6,
-      "topic:programming-pedagogy": 1,
-      "topic:project-based-learning": 2,
-      "topic:scaffolding": 3,
+      "topic:professional-practice": 8,
+      "topic:programming-pedagogy": 2,
+      "topic:project-based-learning": 3,
+      "topic:scaffolding": 4,
       "topic:security-education": 1,
       "topic:situated-learning": 1,
-      "topic:version-control": 1
+      "topic:software-process": 1,
+      "topic:testing": 3,
+      "topic:version-control": 9,
+      "topic:workforce-readiness": 2
     },
     "domain:data-science": {
       "topic:competency": 1,

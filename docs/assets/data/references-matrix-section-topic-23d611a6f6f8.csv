@@ -14,13 +14,16 @@ Pedagogical foundations and authentic learning,topic:experimentation,1
 Pedagogical foundations and authentic learning,topic:learning-outcomes,1
 Pedagogical foundations and authentic learning,topic:professional-practice,1
 Pedagogical foundations and authentic learning,topic:programming-pedagogy,1
-Pedagogical foundations and authentic learning,topic:project-based-learning,1
+Pedagogical foundations and authentic learning,topic:project-based-learning,2
 Pedagogical foundations and authentic learning,topic:scaffolding,1
 Pedagogical foundations and authentic learning,topic:situated-learning,1
-Professional competencies and curriculum,topic:competency,3
+Professional competencies and curriculum,topic:competency,4
 Professional competencies and curriculum,topic:curriculum,3
-Professional competencies and curriculum,topic:professional-practice,2
+Professional competencies and curriculum,topic:professional-practice,3
 Professional competencies and curriculum,topic:security-education,1
+Professional competencies and curriculum,topic:testing,1
+Professional competencies and curriculum,topic:version-control,1
+Professional competencies and curriculum,topic:workforce-readiness,2
 Professional computing practices and reproducibility,topic:github,1
 Professional computing practices and reproducibility,topic:learning-outcomes,1
 Professional computing practices and reproducibility,topic:professional-practice,2
@@ -28,3 +31,12 @@ Professional computing practices and reproducibility,topic:project-organization,
 Professional computing practices and reproducibility,topic:reproducibility,2
 Professional computing practices and reproducibility,topic:testing,1
 Professional computing practices and reproducibility,topic:version-control,3
+"Version control, testing and workflows in computing courses",topic:automated-assessment,2
+"Version control, testing and workflows in computing courses",topic:development-environment,1
+"Version control, testing and workflows in computing courses",topic:github,2
+"Version control, testing and workflows in computing courses",topic:professional-practice,1
+"Version control, testing and workflows in computing courses",topic:programming-pedagogy,1
+"Version control, testing and workflows in computing courses",topic:scaffolding,1
+"Version control, testing and workflows in computing courses",topic:software-process,1
+"Version control, testing and workflows in computing courses",topic:testing,2
+"Version control, testing and workflows in computing courses",topic:version-control,7

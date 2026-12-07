@@ -1,7 +1,7 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "row_dimension": "year",
@@ -15,6 +15,23 @@
       "topic:authentic-assessment": 1,
       "topic:professional-practice": 1
     },
+    "2006": {
+      "topic:programming-pedagogy": 1,
+      "topic:software-process": 1,
+      "topic:testing": 1,
+      "topic:version-control": 1
+    },
+    "2008": {
+      "topic:professional-practice": 1,
+      "topic:workforce-readiness": 1
+    },
+    "2013": {
+      "topic:competency": 1,
+      "topic:development-environment": 1,
+      "topic:testing": 1,
+      "topic:version-control": 2,
+      "topic:workforce-readiness": 1
+    },
     "2014": {
       "topic:active-learning": 1,
       "topic:learning-outcomes": 1,
@@ -23,17 +40,32 @@
       "topic:testing": 1,
       "topic:version-control": 1
     },
+    "2015": {
+      "topic:professional-practice": 1,
+      "topic:version-control": 1
+    },
     "2017": {
+      "topic:github": 1,
       "topic:professional-practice": 1,
       "topic:project-organization": 1,
       "topic:reproducibility": 1,
+      "topic:scaffolding": 1,
+      "topic:version-control": 3
+    },
+    "2018": {
+      "topic:automated-assessment": 1,
+      "topic:testing": 1,
       "topic:version-control": 1
     },
     "2019": {
+      "topic:automated-assessment": 1,
       "topic:code-reading": 1,
       "topic:experimentation": 1,
+      "topic:github": 1,
       "topic:programming-pedagogy": 1,
-      "topic:scaffolding": 1
+      "topic:project-based-learning": 1,
+      "topic:scaffolding": 1,
+      "topic:version-control": 1
     },
     "2020": {
       "topic:competency": 1,

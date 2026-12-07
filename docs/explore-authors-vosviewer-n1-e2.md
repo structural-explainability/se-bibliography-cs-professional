@@ -9,11 +9,11 @@ Minimum records per node: 1.
 Minimum records per link: 2.
 Eligible isolated nodes remain in the data.
 
-Nodes: **64**. Links: **0**.
+Nodes: **84**. Links: **0**.
 
 [Network JSON](assets/data/authors-vosviewer-n1-e2.json)
 
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

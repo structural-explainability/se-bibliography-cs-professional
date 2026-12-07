@@ -19,8 +19,9 @@ An entry may carry several keywords with the same prefix.
 | `method:` | The approach used or studied               |
 | `topic:`  | The subject or question addressed          |
 | `tool:`   | A named system, library, model or ontology |
+| `venue:`  | The publication venue, where worth noting  |
 
-The initial collection uses `domain:` and `topic:`.
+The collection uses `domain:`, `topic:` and `venue:`.
 The other prefixes are available for future entries.
 
 ## Domain
@@ -38,6 +39,7 @@ The other prefixes are available for future entries.
 | `topic:active-learning` | Learning through active engagement with tasks |
 | `topic:authentic-assessment` | Assessment aligned with meaningful professional tasks |
 | `topic:authentic-practice` | Learning or working in realistic professional contexts |
+| `topic:automated-assessment` | Automated checking or grading of student work |
 | `topic:code-reading` | Reading and understanding existing code |
 | `topic:competency` | Knowledge, skills and dispositions for effective practice |
 | `topic:curriculum` | Design and organization of educational programs |
@@ -53,8 +55,20 @@ The other prefixes are available for future entries.
 | `topic:scaffolding` | Structured support for developing independent skills |
 | `topic:security-education` | Teaching and learning security concepts and practices |
 | `topic:situated-learning` | Learning through activity in its social or practical context |
+| `topic:software-process` | How developers carry out and sequence development work |
 | `topic:testing` | Checking software behavior against expectations |
 | `topic:version-control` | Tracking and managing changes to artifacts |
+| `topic:workforce-readiness` | Preparation of graduates for professional work |
+
+## Venue
+
+| Keyword | Use |
+| --- | --- |
+| `venue:comped` | ACM Global Computing Education Conference (CompEd) |
+| `venue:iticse` | ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE) |
+| `venue:jcsc` | Journal of Computing Sciences in Colleges (CCSC regional conferences) |
+| `venue:sigcse-ts` | ACM Technical Symposium on Computer Science Education (SIGCSE TS) |
+| `venue:toce` | ACM Transactions on Computing Education (TOCE) |
 
 ## Adding Keywords
 

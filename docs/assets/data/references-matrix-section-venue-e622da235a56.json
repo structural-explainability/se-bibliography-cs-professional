@@ -1,0 +1,24 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
+    "commit": null
+  },
+  "row_dimension": "section",
+  "column_dimension": "prefix:venue",
+  "counts": {
+    "Pedagogical foundations and authentic learning": {
+      "venue:jcsc": 1,
+      "venue:toce": 1
+    },
+    "Professional competencies and curriculum": {
+      "venue:sigcse-ts": 2
+    },
+    "Version control, testing and workflows in computing courses": {
+      "venue:comped": 1,
+      "venue:iticse": 1,
+      "venue:jcsc": 4,
+      "venue:sigcse-ts": 2
+    }
+  }
+}

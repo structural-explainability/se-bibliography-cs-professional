@@ -29,7 +29,7 @@ Associations do not establish semantic equivalence or influence.
 
 | Label | Records |
 | --- | ---: |
-| domain:computing-education | 12 |
+| domain:computing-education | 23 |
 | domain:scientific-computing | 2 |
 | domain:data-science | 1 |
 
@@ -49,26 +49,51 @@ Associations do not establish semantic equivalence or influence.
 
 | Label | Records |
 | --- | ---: |
-| topic:professional-practice | 8 |
+| topic:version-control | 11 |
+| topic:professional-practice | 10 |
 | topic:curriculum | 5 |
-| topic:competency | 3 |
-| topic:scaffolding | 3 |
-| topic:version-control | 3 |
+| topic:competency | 4 |
+| topic:scaffolding | 4 |
+| topic:testing | 4 |
+| topic:github | 3 |
+| topic:project-based-learning | 3 |
 | topic:authentic-practice | 2 |
+| topic:automated-assessment | 2 |
+| topic:development-environment | 2 |
 | topic:experimentation | 2 |
 | topic:learning-outcomes | 2 |
-| topic:project-based-learning | 2 |
+| topic:programming-pedagogy | 2 |
 | topic:reproducibility | 2 |
+| topic:workforce-readiness | 2 |
 | topic:active-learning | 1 |
 | topic:authentic-assessment | 1 |
 | topic:code-reading | 1 |
-| topic:development-environment | 1 |
-| topic:github | 1 |
-| topic:programming-pedagogy | 1 |
 | topic:project-organization | 1 |
 | topic:security-education | 1 |
 | topic:situated-learning | 1 |
-| topic:testing | 1 |
+| topic:software-process | 1 |
+
+## Prefix: venue
+
+![Keywords: venue](assets/images/references-dimensions-venue-e622da235a56-bar.svg)
+
+<iframe
+  src="../assets/html/references-dimensions-venue-e622da235a56.html"
+  title="Keywords: venue"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](assets/html/references-dimensions-venue-e622da235a56.html)
+
+| Label | Records |
+| --- | ---: |
+| venue:jcsc | 5 |
+| venue:sigcse-ts | 4 |
+| venue:comped | 1 |
+| venue:iticse | 1 |
+| venue:toce | 1 |
 
 ## Cross-prefix associations
 
@@ -87,6 +112,38 @@ Associations do not establish semantic equivalence or influence.
 [Complete CSV](assets/data/references-matrix-domain-f2ff83860a4d-topic-23d611a6f6f8.csv)
 
 [Complete JSON](assets/data/references-matrix-domain-f2ff83860a4d-topic-23d611a6f6f8.json)
+
+### domain × venue
+
+<iframe
+  src="../assets/html/references-matrix-domain-f2ff83860a4d-venue-e622da235a56.html"
+  title="domain × venue"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](assets/html/references-matrix-domain-f2ff83860a4d-venue-e622da235a56.html)
+
+[Complete CSV](assets/data/references-matrix-domain-f2ff83860a4d-venue-e622da235a56.csv)
+
+[Complete JSON](assets/data/references-matrix-domain-f2ff83860a4d-venue-e622da235a56.json)
+
+### topic × venue
+
+<iframe
+  src="../assets/html/references-matrix-topic-23d611a6f6f8-venue-e622da235a56.html"
+  title="topic × venue"
+  height="602"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](assets/html/references-matrix-topic-23d611a6f6f8-venue-e622da235a56.html)
+
+[Complete CSV](assets/data/references-matrix-topic-23d611a6f6f8-venue-e622da235a56.csv)
+
+[Complete JSON](assets/data/references-matrix-topic-23d611a6f6f8-venue-e622da235a56.json)
 
 ## Section and year associations
 
@@ -111,7 +168,7 @@ Associations do not establish semantic equivalence or influence.
 <iframe
   src="../assets/html/references-matrix-year-domain-f2ff83860a4d.html"
   title="Year × domain"
-  height="490"
+  height="630"
   loading="lazy"
   style="width: 100%; border: 0;"
 ></iframe>
@@ -143,7 +200,7 @@ Associations do not establish semantic equivalence or influence.
 <iframe
   src="../assets/html/references-matrix-year-topic-23d611a6f6f8.html"
   title="Year × topic"
-  height="490"
+  height="630"
   loading="lazy"
   style="width: 100%; border: 0;"
 ></iframe>
@@ -154,7 +211,39 @@ Associations do not establish semantic equivalence or influence.
 
 [Complete JSON](assets/data/references-matrix-year-topic-23d611a6f6f8.json)
 
+### Section × venue
+
+<iframe
+  src="../assets/html/references-matrix-section-venue-e622da235a56.html"
+  title="Section × venue"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](assets/html/references-matrix-section-venue-e622da235a56.html)
+
+[Complete CSV](assets/data/references-matrix-section-venue-e622da235a56.csv)
+
+[Complete JSON](assets/data/references-matrix-section-venue-e622da235a56.json)
+
+### Year × venue
+
+<iframe
+  src="../assets/html/references-matrix-year-venue-e622da235a56.html"
+  title="Year × venue"
+  height="450"
+  loading="lazy"
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Open interactive chart](assets/html/references-matrix-year-venue-e622da235a56.html)
+
+[Complete CSV](assets/data/references-matrix-year-venue-e622da235a56.csv)
+
+[Complete JSON](assets/data/references-matrix-year-venue-e622da235a56.json)
+
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

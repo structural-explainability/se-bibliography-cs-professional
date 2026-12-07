@@ -1,7 +1,7 @@
 {
   "provenance": {
     "source": "references-curated.bib",
-    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
     "commit": null
   },
   "row_dimension": "section",
@@ -11,15 +11,18 @@
       "domain:computing-education": 3
     },
     "Pedagogical foundations and authentic learning": {
-      "domain:computing-education": 5
+      "domain:computing-education": 6
     },
     "Professional competencies and curriculum": {
-      "domain:computing-education": 3,
+      "domain:computing-education": 5,
       "domain:data-science": 1
     },
     "Professional computing practices and reproducibility": {
       "domain:computing-education": 1,
       "domain:scientific-computing": 2
+    },
+    "Version control, testing and workflows in computing courses": {
+      "domain:computing-education": 8
     }
   }
 }

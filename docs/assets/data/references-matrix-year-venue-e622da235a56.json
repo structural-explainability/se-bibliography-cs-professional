@@ -1,0 +1,37 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
+    "commit": null
+  },
+  "row_dimension": "year",
+  "column_dimension": "prefix:venue",
+  "counts": {
+    "2006": {
+      "venue:jcsc": 1,
+      "venue:sigcse-ts": 1
+    },
+    "2008": {
+      "venue:sigcse-ts": 1
+    },
+    "2013": {
+      "venue:sigcse-ts": 2
+    },
+    "2015": {
+      "venue:iticse": 1
+    },
+    "2017": {
+      "venue:jcsc": 2
+    },
+    "2018": {
+      "venue:jcsc": 1
+    },
+    "2019": {
+      "venue:comped": 1,
+      "venue:jcsc": 1
+    },
+    "2025": {
+      "venue:toce": 1
+    }
+  }
+}

@@ -11,6 +11,17 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Added
+
+- 11 computing education references from JCSC (5), SIGCSE TS (4), ITiCSE (1) and CompEd (1).
+- `venue:` keyword prefix for computing education venues.
+
+### Changed
+
+- Generate keyword networks for every discovered prefix and prefix pair
+  instead of naming prefixes in workflows (requires se-bibliography 0.4.0).
+- Generate the coverage view.
+
 ---
 
 ## [0.1.0] - 2026-12-06
@@ -125,10 +136,8 @@ uvx --python 3.15 se-bibliography@latest validate
 
 uvx --python 3.15 se-bibliography@latest build --public-base-url https://structural-explainability.github.io/se-bibliography-cs-professional/
 
-# generate network views
-uvx --python 3.15 se-bibliography@latest networks --prefix topic
-
-uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain topic
+# generate network views for every discovered keyword prefix and pair
+uvx --python 3.15 se-bibliography@latest networks --each-prefix
 
 uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
 ```
@@ -152,7 +161,7 @@ uv run python -m zensical serve --open
 ### Task 3. Git Add-Commit-Push, Then Tag
 
 ```shell
-git add -A
+git add .
 git commit -m "Prep X.Y.Z"
 git push -u origin main
 ```

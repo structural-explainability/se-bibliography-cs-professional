@@ -1,0 +1,18 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c",
+    "commit": null
+  },
+  "row_dimension": "prefix:domain",
+  "column_dimension": "prefix:venue",
+  "counts": {
+    "domain:computing-education": {
+      "venue:comped": 1,
+      "venue:iticse": 1,
+      "venue:jcsc": 5,
+      "venue:sigcse-ts": 4,
+      "venue:toce": 1
+    }
+  }
+}

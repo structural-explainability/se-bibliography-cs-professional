@@ -30,9 +30,14 @@ Records without a four-digit publication year: **0**.
 | --- | ---: |
 | 1989 | 1 |
 | 2004 | 1 |
+| 2006 | 2 |
+| 2008 | 1 |
+| 2013 | 2 |
 | 2014 | 2 |
-| 2017 | 1 |
-| 2019 | 1 |
+| 2015 | 1 |
+| 2017 | 3 |
+| 2018 | 1 |
+| 2019 | 3 |
 | 2020 | 1 |
 | 2021 | 1 |
 | 2024 | 2 |
@@ -42,4 +47,4 @@ Records without a four-digit publication year: **0**.
 ---
 
 Source: `references-curated.bib`  
-SHA-256: `c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc`
+SHA-256: `1c3e3454efd7ab535b88fbbf6757fb357e273b8fbd4f7eacc70d4b14dab2eb4c`

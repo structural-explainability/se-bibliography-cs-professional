@@ -21,6 +21,14 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - Generate keyword networks for every discovered prefix and prefix pair
   instead of naming prefixes in workflows (requires se-bibliography 0.4.0).
 - Generate the coverage view.
+- Generated explore pages live in `docs/explore-<name>/index.md`
+  so embedded chart paths resolve for repository link checks
+  (requires se-bibliography 0.5.0). Site URLs are unchanged.
+
+### Removed
+
+- Generated method, tool and type views copied from the Math Ops template;
+  this bibliography does not use those prefixes.
 
 ---
 

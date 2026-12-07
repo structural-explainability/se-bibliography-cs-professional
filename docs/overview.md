@@ -2,6 +2,38 @@
 
 # Bibliography Overview
 
+**14** references · **4** research areas · **23** keyword labels
+
+![References by research area](assets/images/references-summary-bar.svg)
+
+## Keyword Relationships
+
+Nodes represent supplied keyword labels. Links represent co-occurrence within references.
+
+<iframe
+  src="https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-cs-professional%2Fassets%2Fdata%2Freferences-summary-keywords-vosviewer.json&amp;simple_ui=true"
+  title="Keyword Relationships"
+  height="600"
+  loading="lazy"
+  allowfullscreen
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Explore in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-cs-professional%2Fassets%2Fdata%2Freferences-summary-keywords-vosviewer.json)
+
+## Explore the Collection
+
+| Research area | Records |
+| --- | ---: |
+| [Pedagogical foundations and authentic learning](#section-890faddd2e0a86af) | 5 |
+| [Professional competencies and curriculum](#section-dfc7ed94e02af802) | 3 |
+| [Professional computing practices and reproducibility](#section-80e7de4836015ba8) | 3 |
+| [Applied Python primary artifacts (project documentation, not peer reviewed)](#section-a4268eceece3a85a) | 3 |
+| **Total records** | **14** |
+
+<details markdown="1">
+<summary>Corpus Measures and Completeness</summary>
+
 | Corpus measure | Value |
 | --- | ---: |
 | Records | 14 |
@@ -18,15 +50,7 @@
 | Missing authors and editors | 0 |
 | Missing keywords | 0 |
 
-![References by research area](assets/images/references-summary-bar.svg)
-
-| Research area | Records |
-| --- | ---: |
-| [Pedagogical foundations and authentic learning](#section-890faddd2e0a86af) | 5 |
-| [Professional competencies and curriculum](#section-dfc7ed94e02af802) | 3 |
-| [Professional computing practices and reproducibility](#section-80e7de4836015ba8) | 3 |
-| [Applied Python primary artifacts (project documentation, not peer reviewed)](#section-a4268eceece3a85a) | 3 |
-| **Total records** | **14** |
+</details>
 
 <a id="section-890faddd2e0a86af"></a>
 

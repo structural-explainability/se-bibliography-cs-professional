@@ -23,7 +23,7 @@ on:
       package-spec:
         description: Analytical package source
         type: string
-        default: se-bibliography==0.2.0
+        default: se-bibliography@latest
 
   workflow_dispatch:
     inputs:
@@ -42,12 +42,12 @@ on:
           - networks
           - export
           - networks-topic
-          - networks-domain-method
+          - networks-domain-topic
           - networks-repeated
       package-spec:
         description: Analytical package source
         type: string
-        default: se-bibliography==0.2.0
+        default: se-bibliography@latest
 
 permissions:
   contents: read
@@ -89,8 +89,8 @@ jobs:
             networks-topic)
               args=(networks --prefix topic)
               ;;
-            networks-domain-method)
-              args=(networks --cross-prefix domain method)
+            networks-domain-topic)
+              args=(networks --cross-prefix domain topic)
               ;;
             networks-repeated)
               args=(networks --min-cooccurrence 2)

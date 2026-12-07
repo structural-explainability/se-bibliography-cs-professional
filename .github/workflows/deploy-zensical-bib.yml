@@ -65,7 +65,7 @@ jobs:
       contents: read
     uses: $/.github/workflows/deploy-overview-summary.yml
     with:
-      package-spec: se-bibliography==0.2.0
+      package-spec: se-bibliography@latest
 
   views:
     name: Generate ${{ matrix.view }}
@@ -83,13 +83,13 @@ jobs:
           - networks
           - export
           - networks-topic
-          - networks-domain-method
+          - networks-domain-topic
           - networks-repeated
 
     uses: $/.github/workflows/deploy-bibliography-view.yml
     with:
       view: ${{ matrix.view }}
-      package-spec: se-bibliography==0.2.0
+      package-spec: se-bibliography@latest
 
   docs:
     name: Deploy Documentation site

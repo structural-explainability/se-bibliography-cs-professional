@@ -100,7 +100,10 @@ git rev-parse --show-object-format
 1.2. `CHANGELOG.md` - add section, move unreleased entries, update links
 1.3. `pyproject.toml` - update build system `fallback-version`
 
-Do not modify finalized scientific records as part of release preparation.
+NOTE: If **se-bibliography** gets updated, change its version in:
+
+- `pyproject.toml` - update se-bibliography version
+- `SE_MANIFEST.toml` - update se-bibliography version
 
 ### Task 2. Set Up and Validate
 
@@ -130,12 +133,6 @@ uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain topic
 uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
 ```
 
-Preview:
-
-```shell
-uv run python -m zensical serve --open
-```
-
 Final validation and preparation for release.
 
 ```shell
@@ -144,6 +141,12 @@ uvx cffconvert --validate
 ./sit.ps1
 uv build
 uvx twine check dist/*
+```
+
+Optional preview:
+
+```shell
+uv run python -m zensical serve --open
 ```
 
 ### Task 3. Git Add-Commit-Push, Then Tag

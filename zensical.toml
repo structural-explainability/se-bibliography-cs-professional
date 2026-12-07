@@ -9,7 +9,7 @@
 # WHY: Centralizes project documentation configuration.
 
 [project]
-site_name = "Mathematical Operations Bibliography" # CUSTOM: Set the name that appears in the browser tab.
+site_name = "Professional Practice in Computer Science" # CUSTOM: Set the name that appears in the browser tab.
 site_url = "https://structural-explainability.github.io/se-bibliography-cs-professional/"
 repo_url = "https://github.com/structural-explainability/se-bibliography-cs-professional"
 repo_name = "se-bibliography-cs-professional"

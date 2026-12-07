@@ -125,7 +125,7 @@ uvx --python 3.15 se-bibliography@latest build --public-base-url https://structu
 # generate network views
 uvx --python 3.15 se-bibliography@latest networks --prefix topic
 
-uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain method
+uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain topic
 
 uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
 ```

@@ -1,0 +1,264 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "domain:computing-education",
+        "weights": {
+          "Documents": 12
+        }
+      },
+      {
+        "id": 2,
+        "label": "domain:data-science",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "domain:scientific-computing",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 4,
+        "label": "topic:active-learning",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "topic:authentic-assessment",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 6,
+        "label": "topic:authentic-practice",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 7,
+        "label": "topic:code-reading",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "topic:competency",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 9,
+        "label": "topic:curriculum",
+        "weights": {
+          "Documents": 5
+        }
+      },
+      {
+        "id": 10,
+        "label": "topic:development-environment",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 11,
+        "label": "topic:experimentation",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 12,
+        "label": "topic:github",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 13,
+        "label": "topic:learning-outcomes",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 14,
+        "label": "topic:professional-practice",
+        "weights": {
+          "Documents": 8
+        }
+      },
+      {
+        "id": 15,
+        "label": "topic:programming-pedagogy",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 16,
+        "label": "topic:project-based-learning",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 17,
+        "label": "topic:project-organization",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 18,
+        "label": "topic:reproducibility",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 19,
+        "label": "topic:scaffolding",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 20,
+        "label": "topic:security-education",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 21,
+        "label": "topic:situated-learning",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 22,
+        "label": "topic:testing",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 23,
+        "label": "topic:version-control",
+        "weights": {
+          "Documents": 3
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 1,
+        "target_id": 6,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 8,
+        "strength": 3
+      },
+      {
+        "source_id": 1,
+        "target_id": 9,
+        "strength": 5
+      },
+      {
+        "source_id": 1,
+        "target_id": 11,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 13,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 14,
+        "strength": 6
+      },
+      {
+        "source_id": 1,
+        "target_id": 16,
+        "strength": 2
+      },
+      {
+        "source_id": 1,
+        "target_id": 19,
+        "strength": 3
+      },
+      {
+        "source_id": 3,
+        "target_id": 18,
+        "strength": 2
+      },
+      {
+        "source_id": 3,
+        "target_id": 23,
+        "strength": 2
+      },
+      {
+        "source_id": 9,
+        "target_id": 8,
+        "strength": 3
+      },
+      {
+        "source_id": 11,
+        "target_id": 19,
+        "strength": 2
+      },
+      {
+        "source_id": 14,
+        "target_id": 3,
+        "strength": 2
+      },
+      {
+        "source_id": 14,
+        "target_id": 8,
+        "strength": 2
+      },
+      {
+        "source_id": 14,
+        "target_id": 9,
+        "strength": 3
+      },
+      {
+        "source_id": 14,
+        "target_id": 18,
+        "strength": 2
+      },
+      {
+        "source_id": 14,
+        "target_id": 19,
+        "strength": 2
+      },
+      {
+        "source_id": 14,
+        "target_id": 23,
+        "strength": 2
+      },
+      {
+        "source_id": 18,
+        "target_id": 23,
+        "strength": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "commit": null
+  },
+  "row_dimension": "section",
+  "column_dimension": "prefix:domain",
+  "counts": {
+    "Applied Python primary artifacts (project documentation, not peer reviewed)": {
+      "domain:computing-education": 3
+    },
+    "Pedagogical foundations and authentic learning": {
+      "domain:computing-education": 5
+    },
+    "Professional competencies and curriculum": {
+      "domain:computing-education": 3,
+      "domain:data-science": 1
+    },
+    "Professional computing practices and reproducibility": {
+      "domain:computing-education": 1,
+      "domain:scientific-computing": 2
+    }
+  }
+}

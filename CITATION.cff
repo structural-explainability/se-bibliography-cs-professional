@@ -1,0 +1,61 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+type: software
+message: "If you use this work, please cite it using the metadata in this file (CITATION.cff)."
+
+title: "Structural Explainability: Professional Practice Bibliography"
+version: "0.1.0"
+date-released: "2026-12-06"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-bibliography-cs-professional"
+url: "https://github.com/structural-explainability/se-bibliography-cs-professional"
+license: MIT
+
+abstract: >
+  A curated, machine-readable bibliography on professional computing
+  practice and computing education, with an emphasis on graduate
+  computer science and applied analytics. The collection includes
+  scholarship on authentic learning, project-based learning, programming
+  pedagogy, professional competencies, curriculum design, and assessment.
+  It also covers reproducible computing, project organization, version
+  control, testing, and reusable instructional resources, including
+  Applied Python and EPIC Workflows. The bibliography supports scholarly
+  research, education, computational analysis and interactive literature
+  exploration. Community-contributed references are maintained separately
+  from the curated collection.
+
+keywords:
+  - structural-explainability
+  - computing-education
+  - graduate-education
+  - data-analytics-education
+  - professional-practice
+  - project-based-learning
+  - authentic-learning
+  - authentic-assessment
+  - programming-pedagogy
+  - scaffolding
+  - competency-based-education
+  - curriculum-design
+  - reproducibility
+  - version-control
+  - software-testing
+  - applied-python
+  - epic-workflows
+  - bibliography
+  - bibtex
+  - bibliometrics
+  - literature-exploration
+  - data-visualization

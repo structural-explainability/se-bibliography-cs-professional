@@ -1,0 +1,72 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_version = "0.6.1"
+schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
+
+[repository]
+organization = "structural-explainability"
+name = "se-bibliography-cs-professional"
+class = "bibliography"
+kind = "cs-professional"
+status = "active"
+since = "2026"
+summary = "Curated scholarly bibliography on professional computing practice, authentic project-based learning, reusable instructional resources and reproducible computing in graduate computer science and applied analytics."
+
+[layer]
+space = "research"
+role = "bibliography"
+
+[depends]
+required = [
+    { repository = "structural-explainability/se-bibliography", kind = "tooling", version = ">=0.2.0", reason = "Bibliography analysis and visualization." },
+]
+optional = []
+
+[provides]
+artifacts = [
+    "README.md",
+    "references-contributed.bib",
+    "references-curated.bib",
+    "references-keywords.md",
+]
+
+[scope]
+includes = [
+    "curated literature on computing education and professional computing practice",
+    "authentic learning, active learning and project-based learning",
+    "programming pedagogy, scaffolding and experimentation",
+    "professional competencies, curriculum design and assessment",
+    "professional project organization and development environments",
+    "version control, testing and reproducible computing practices",
+    "transfer of professional computing skills across courses and domains",
+    "reusable instructional resources, including Applied Python and EPIC Workflows",
+    "bibliographic metadata, keywords and annotations",
+    "independently attributable community contributions",
+    "computational literature exploration and visualization",
+    "machine-readable bibliographic data for independent reuse",
+]
+
+excludes = [
+    "comprehensive coverage of computing education literature",
+    "authoritative classifications of computing pedagogy or competencies",
+    "implementation or maintenance of instructional projects",
+    "claims of instructional effectiveness unsupported by empirical evidence",
+    "scientific experimental commitments and finalized run records",
+    "automatic inclusion of community-contributed references",
+    "claims of originality based solely on literature organization",
+]
+
+[citation]
+cff = "CITATION.cff"
+preferred = "CITATION.cff"
+
+[traceability]
+identifier_map = "none"

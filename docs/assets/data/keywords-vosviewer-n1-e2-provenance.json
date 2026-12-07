@@ -1,0 +1,10 @@
+{
+  "source": "references-curated.bib",
+  "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+  "commit": null,
+  "field": "keywords",
+  "prefix": null,
+  "cross_prefix": null,
+  "min_occurrence": 1,
+  "min_cooccurrence": 2
+}

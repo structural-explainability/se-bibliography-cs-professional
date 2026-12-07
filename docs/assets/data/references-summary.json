@@ -1,0 +1,28 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "commit": null
+  },
+  "metrics": {
+    "records": 14,
+    "sections": 4,
+    "earliest_year": 1989,
+    "latest_year": 2026,
+    "year_span": 37,
+    "missing_year": 0,
+    "author_labels": 64,
+    "keyword_labels": 23,
+    "missing_authors": 0,
+    "editor_labels": 0,
+    "editor_only_records": 0,
+    "missing_authors_and_editors": 0,
+    "missing_keywords": 0
+  },
+  "sections": {
+    "Pedagogical foundations and authentic learning": 5,
+    "Professional competencies and curriculum": 3,
+    "Professional computing practices and reproducibility": 3,
+    "Applied Python primary artifacts (project documentation, not peer reviewed)": 3
+  }
+}

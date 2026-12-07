@@ -1,0 +1,343 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "commit": null
+  },
+  "records": [
+    {
+      "key": "brown1989situated",
+      "kind": "article",
+      "title": "Situated Cognition and the Culture of Learning",
+      "year": 1989,
+      "authors": [
+        "Brown, John Seely",
+        "Collins, Allan",
+        "Duguid, Paul"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:situated-learning",
+        "topic:authentic-practice"
+      ],
+      "section": "Pedagogical foundations and authentic learning",
+      "url": "https://doi.org/10.3102/0013189X018001032",
+      "doi": "10.3102/0013189X018001032",
+      "annotation": "Theoretical foundation for learning through meaningful activity in authentic contexts.",
+      "editors": []
+    },
+    {
+      "key": "gulikers2004authentic",
+      "kind": "article",
+      "title": "A Five-Dimensional Framework for Authentic Assessment",
+      "year": 2004,
+      "authors": [
+        "Gulikers, Judith T. M.",
+        "Bastiaens, Theo J.",
+        "Kirschner, Paul A."
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:authentic-assessment",
+        "topic:professional-practice"
+      ],
+      "section": "Pedagogical foundations and authentic learning",
+      "url": "https://doi.org/10.1007/BF02504676",
+      "doi": "10.1007/BF02504676",
+      "annotation": "Framework for relating assessment design to professional practice; relevant to assessing complete project artifacts.",
+      "editors": []
+    },
+    {
+      "key": "freeman2014active",
+      "kind": "article",
+      "title": "Active Learning Increases Student Performance in Science, Engineering, and Mathematics",
+      "year": 2014,
+      "authors": [
+        "Freeman, Scott",
+        "Eddy, Sarah L.",
+        "McDonough, Miles",
+        "Smith, Michelle K.",
+        "Okoroafor, Nnadozie",
+        "Jordt, Hannah",
+        "Wenderoth, Mary Pat"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:active-learning",
+        "topic:learning-outcomes"
+      ],
+      "section": "Pedagogical foundations and authentic learning",
+      "url": "https://doi.org/10.1073/pnas.1319030111",
+      "doi": "10.1073/pnas.1319030111",
+      "annotation": "Broad STEM evidence for active learning; not a direct evaluation of the Applied Python approach.",
+      "editors": []
+    },
+    {
+      "key": "sentance2019primm",
+      "kind": "article",
+      "title": "Teaching Computer Programming with PRIMM: A Sociocultural Perspective",
+      "year": 2019,
+      "authors": [
+        "Sentance, Sue",
+        "Waite, Jane",
+        "Kallia, Maria"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:programming-pedagogy",
+        "topic:scaffolding",
+        "topic:code-reading",
+        "topic:experimentation"
+      ],
+      "section": "Pedagogical foundations and authentic learning",
+      "url": "https://doi.org/10.1080/08993408.2019.1608781",
+      "doi": "10.1080/08993408.2019.1608781",
+      "annotation": "Predict, Run, Investigate, Modify, Make is a close pedagogical comparator for EPIC; distinguish its school setting from professional project workflows.",
+      "editors": []
+    },
+    {
+      "key": "suleiman2025project",
+      "kind": "article",
+      "title": "Systematic Literature Review on Project-Based Learning in Computing Education",
+      "year": 2025,
+      "authors": [
+        "Suleiman, Ahmad Daudu",
+        "Hou, Daqing",
+        "Liu, Yu",
+        "DeWaters, Jan E.",
+        "Shepherd, David C.",
+        "de Souza, Juliana Gonçalves"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:project-based-learning",
+        "topic:authentic-practice",
+        "topic:curriculum"
+      ],
+      "section": "Pedagogical foundations and authentic learning",
+      "url": "https://doi.org/10.1145/3743684",
+      "doi": "10.1145/3743684",
+      "annotation": "Review of computing project-based learning implementations and course design attributes; useful for situating EPIC in existing research.",
+      "editors": []
+    },
+    {
+      "key": "cc2020taskforce2020curricula",
+      "kind": "book",
+      "title": "Computing Curricula 2020: Paradigms for Global Computing Education",
+      "year": 2020,
+      "authors": [
+        "CC2020 Task Force"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:competency",
+        "topic:curriculum",
+        "topic:professional-practice"
+      ],
+      "section": "Professional competencies and curriculum",
+      "url": "https://doi.org/10.1145/3467967",
+      "doi": "10.1145/3467967",
+      "annotation": "Cross-disciplinary curricular guidance linking knowledge, skills, and dispositions.",
+      "editors": []
+    },
+    {
+      "key": "kumar2024cs2023",
+      "kind": "book",
+      "title": "Computer Science Curricula 2023",
+      "year": 2024,
+      "authors": [
+        "Kumar, Amruth N.",
+        "Raj, Rajendra K.",
+        "Aly, Sherif G.",
+        "Anderson, Monica D.",
+        "Becker, Brett A.",
+        "Blumenthal, Richard L.",
+        "Eaton, Eric",
+        "Epstein, Susan L.",
+        "Goldweber, Michael",
+        "Jalote, Pankaj",
+        "Lea, Douglas",
+        "Oudshoorn, Michael",
+        "Pias, Marcelo",
+        "Reiser, Susan",
+        "Servin, Christian",
+        "Simha, Rahul",
+        "Winters, Titus",
+        "Xiang, Qiao"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:competency",
+        "topic:curriculum",
+        "topic:professional-practice",
+        "topic:security-education"
+      ],
+      "section": "Professional competencies and curriculum",
+      "url": "https://csed.acm.org/",
+      "doi": "10.1145/3664191",
+      "annotation": "Current computer science curricular framework; supports analysis of professional dispositions and security competencies.",
+      "editors": []
+    },
+    {
+      "key": "acmdstf2021competencies",
+      "kind": "techreport",
+      "title": "Computing Competencies for Undergraduate Data Science Curricula",
+      "year": 2021,
+      "authors": [
+        "ACM Data Science Task Force"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "domain:data-science",
+        "topic:competency",
+        "topic:curriculum"
+      ],
+      "section": "Professional competencies and curriculum",
+      "url": "https://dstf.acm.org/",
+      "doi": "",
+      "annotation": "Disciplinary reference for integrating computing practices with data science education.",
+      "editors": []
+    },
+    {
+      "key": "wilson2014best",
+      "kind": "article",
+      "title": "Best Practices for Scientific Computing",
+      "year": 2014,
+      "authors": [
+        "Wilson, Greg",
+        "Aruliah, D. A.",
+        "Brown, C. Titus",
+        "Chue Hong, Neil P.",
+        "Davis, Matt",
+        "Guy, Richard T.",
+        "Haddock, Steven H. D.",
+        "Huff, Kathryn D.",
+        "Mitchell, Ian M.",
+        "Plumbley, Mark D.",
+        "Waugh, Ben",
+        "White, Ethan P.",
+        "Wilson, Paul"
+      ],
+      "keywords": [
+        "domain:scientific-computing",
+        "topic:professional-practice",
+        "topic:version-control",
+        "topic:testing",
+        "topic:reproducibility"
+      ],
+      "section": "Professional computing practices and reproducibility",
+      "url": "https://doi.org/10.1371/journal.pbio.1001745",
+      "doi": "10.1371/journal.pbio.1001745",
+      "annotation": "Motivates teaching maintainable code, version control, testing, and automation as routine computing skills.",
+      "editors": []
+    },
+    {
+      "key": "wilson2017good",
+      "kind": "article",
+      "title": "Good Enough Practices in Scientific Computing",
+      "year": 2017,
+      "authors": [
+        "Wilson, Greg",
+        "Bryan, Jennifer",
+        "Cranston, Karen",
+        "Kitzes, Justin",
+        "Nederbragt, Lex",
+        "Teal, Tracy K."
+      ],
+      "keywords": [
+        "domain:scientific-computing",
+        "topic:professional-practice",
+        "topic:project-organization",
+        "topic:version-control",
+        "topic:reproducibility"
+      ],
+      "section": "Professional computing practices and reproducibility",
+      "url": "https://doi.org/10.1371/journal.pcbi.1005510",
+      "doi": "10.1371/journal.pcbi.1005510",
+      "annotation": "Accessible baseline practices for organizing projects, managing data, collaborating and tracking work; a close analogue for reusable setup guidance.",
+      "editors": []
+    },
+    {
+      "key": "patani2024github",
+      "kind": "article",
+      "title": "The Impact of GitHub on Students' Learning and Engagement in a Software Engineering Course",
+      "year": 2024,
+      "authors": [
+        "Patani, Prutha",
+        "Tiwari, Saurabh",
+        "Rathore, Santosh Singh"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:version-control",
+        "topic:github",
+        "topic:learning-outcomes"
+      ],
+      "section": "Professional computing practices and reproducibility",
+      "url": "https://doi.org/10.1002/cae.22775",
+      "doi": "10.1002/cae.22775",
+      "annotation": "Empirical related work on structured GitHub use in software engineering education.",
+      "editors": []
+    },
+    {
+      "key": "case2026appliedpython",
+      "kind": "misc",
+      "title": "Applied Python",
+      "year": 2026,
+      "authors": [
+        "Case, Denise"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:professional-practice",
+        "topic:curriculum"
+      ],
+      "section": "Applied Python primary artifacts (project documentation, not peer reviewed)",
+      "url": "https://github.com/applied-python",
+      "doi": "",
+      "annotation": "Primary artifact for the proposed reusable instructional architecture; document the exact revision used in the paper.",
+      "editors": []
+    },
+    {
+      "key": "case2026setup",
+      "kind": "misc",
+      "title": "Applied Python: Setup",
+      "year": 2026,
+      "authors": [
+        "Case, Denise"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:professional-practice",
+        "topic:development-environment",
+        "topic:scaffolding"
+      ],
+      "section": "Applied Python primary artifacts (project documentation, not peer reviewed)",
+      "url": "https://github.com/applied-python/setup",
+      "doi": "",
+      "annotation": "Primary artifact for course-independent machine preparation and verification.",
+      "editors": []
+    },
+    {
+      "key": "case2026epic",
+      "kind": "misc",
+      "title": "Applied Python: EPIC Workflows",
+      "year": 2026,
+      "authors": [
+        "Case, Denise"
+      ],
+      "keywords": [
+        "domain:computing-education",
+        "topic:project-based-learning",
+        "topic:scaffolding",
+        "topic:experimentation",
+        "topic:professional-practice"
+      ],
+      "section": "Applied Python primary artifacts (project documentation, not peer reviewed)",
+      "url": "https://github.com/applied-python/epic",
+      "doi": "",
+      "annotation": "Primary artifact for Explore, Perform Initial Experiment, Implement a Custom Project, and Communicate Results Professionally.",
+      "editors": []
+    }
+  ]
+}

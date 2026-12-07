@@ -1,0 +1,41 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "commit": null
+  },
+  "row_dimension": "prefix:domain",
+  "column_dimension": "prefix:topic",
+  "counts": {
+    "domain:computing-education": {
+      "topic:active-learning": 1,
+      "topic:authentic-assessment": 1,
+      "topic:authentic-practice": 2,
+      "topic:code-reading": 1,
+      "topic:competency": 3,
+      "topic:curriculum": 5,
+      "topic:development-environment": 1,
+      "topic:experimentation": 2,
+      "topic:github": 1,
+      "topic:learning-outcomes": 2,
+      "topic:professional-practice": 6,
+      "topic:programming-pedagogy": 1,
+      "topic:project-based-learning": 2,
+      "topic:scaffolding": 3,
+      "topic:security-education": 1,
+      "topic:situated-learning": 1,
+      "topic:version-control": 1
+    },
+    "domain:data-science": {
+      "topic:competency": 1,
+      "topic:curriculum": 1
+    },
+    "domain:scientific-computing": {
+      "topic:professional-practice": 2,
+      "topic:project-organization": 1,
+      "topic:reproducibility": 2,
+      "topic:testing": 1,
+      "topic:version-control": 2
+    }
+  }
+}

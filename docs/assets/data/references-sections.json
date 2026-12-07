@@ -1,0 +1,13 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "c447b3379f0bc3826686779f641d24a05b78a72511191c47da77a36bbd8538cc",
+    "commit": null
+  },
+  "counts": {
+    "Pedagogical foundations and authentic learning": 5,
+    "Professional competencies and curriculum": 3,
+    "Professional computing practices and reproducibility": 3,
+    "Applied Python primary artifacts (project documentation, not peer reviewed)": 3
+  }
+}
